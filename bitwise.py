@@ -11,3 +11,4 @@ elif bit==0:
     print(n)
 else:
     print(" invalid bit ")
+
